@@ -16,6 +16,8 @@ from paddleocr import PaddleOCR
 from PIL import Image
 from pydantic import BaseModel
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 
