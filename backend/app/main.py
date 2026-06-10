@@ -39,6 +39,8 @@ LOCALHOST_CORS_ORIGIN_REGEX = r"^https?://(127\.0\.0\.1|localhost)(:\d+)?$"
 def _warm_embedding_model() -> None:
     from app.services.chunk_embeddings import ensure_embedding_model
 
+import utils.transport
+import utils.session
     ensure_embedding_model()
 
 
